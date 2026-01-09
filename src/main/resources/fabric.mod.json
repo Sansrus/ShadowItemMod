@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowitem",
+  "version": "${version}",
+  "name": "ShadowItem",
+  "description": " ",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/shadowitem/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "ru.sansrus.shadowitem.client.ShadowitemClient"
+    ],
+    "main": [
+      "ru.sansrus.shadowitem.ShadowItem"
+    ]
+  },
+  "mixins": [
+    "shadowitem.mixins.json",
+    {
+      "config": "shadowitem.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": ">=${minecraft_version}"
+  }
+}
