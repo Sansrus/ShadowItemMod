@@ -3,11 +3,15 @@
   "id": "shadowitem",
   "version": "${version}",
   "name": "ShadowItem",
-  "description": " ",
-  "authors": [],
-  "contact": {},
+  "description": "This mod returns shadow items to the game",
+  "authors": ["Sansrus"],
+  "contact": {
+    "homepage": "https://modrinth.com/user/Sansrus",
+    "sources": "https://github.com/Sansrus/ShadowItemMod",
+    "issues": "https://github.com/Sansrus/ShadowItemMod/issues"
+  },
   "license": "All-Rights-Reserved",
-  "icon": "assets/shadowitem/icon.png",
+  "icon": "assets/icon.png",
   "environment": "*",
   "entrypoints": {
     "client": [
